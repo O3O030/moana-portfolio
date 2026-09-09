@@ -9,16 +9,16 @@ export const videoSectionContent = {
 
 export const selectedWorks: SelectedWork[] = [
   {
-    id: "brand-radar-case-film",
+    id: "mona-ai-concept-film",
     category: "AI × MARKETING",
     number: "01",
-    title: "Brand Radar AI｜Case Film",
-    description: "從行銷問題出發，呈現我如何拆解問題、運用 AI 協作，將洞察轉化為實際行動。",
+    title: "Mona AI Concept Film",
+    description: "以 AI 生成影像與聲音設計打造的品牌概念短片，透過 Mona 的探索旅程，呈現「Imagine. Explore. Build.」的個人創作理念。",
     cta: "WATCH FILM",
-    image: "/images/brand-radar/brand-radar-case-film-cover.png",
-    alt: "Brand Radar AI Case Film 封面",
+    image: "/images/mona-ai-concept-film/mona-ai-concept-film-cover.png",
+    alt: "Mona AI Concept Film 封面",
     kind: "video",
-    videoUrl: "/videos/brand-radar-case-film.mp4",
+    videoUrl: "/videos/mona-ai-concept-film.mp4",
   },
   {
     id: "jewel-2048",
