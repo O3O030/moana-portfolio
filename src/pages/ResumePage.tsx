@@ -65,18 +65,15 @@ function ExperienceAccordion({ experience }: { experience: PrimaryExperience }) 
 
 export function ResumePage() {
   const [showOther, setShowOther] = useState(false);
-  const [showPhone, setShowPhone] = useState(false);
   const brandRadar = projects.find((project) => project.slug === "brand-radar-ai");
   const liveDemo = brandRadar?.externalLinks.find((link) => link.label === "Live Demo");
   return <><Header /><main className="resume-page">
     <section className="resume-profile container">
       <div className="resume-profile-copy">
         <img className="resume-wordmark" src="/images/branding/moana-logo.png" alt="Moana" />
-        <p className="eyebrow">PROFESSIONAL PROFILE · 個人履歷</p><h1>古羽庭 <span>MOANA</span></h1>
+        <p className="eyebrow">PROFESSIONAL PROFILE · 個人履歷</p><h1>Moana</h1>
         <p className="resume-role">行銷 × AI 協作｜專案執行<small>Marketing × AI Collaboration</small></p>
-        <address><span>Taichung, Taiwan</span><a href={`mailto:${siteContent.email}`}>{siteContent.email}</a>{showPhone
-          ? <a href="tel:0908226720" aria-label="撥打電話 0908-226720">0908-226720</a>
-          : <button type="button" className="resume-phone-toggle" aria-expanded="false" aria-label="顯示電話" onClick={() => setShowPhone(true)}><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.2 3.5 10 7.8 8.2 9.6c1.2 2.5 3.7 5 6.2 6.2l1.8-1.8 4.3 2.8-.7 3.2c-.2.8-.9 1.4-1.8 1.4C9.6 21.4 2.6 14.4 2.6 6c0-.9.6-1.6 1.4-1.8l3.2-.7Z" /></svg></button>}</address>
+        <address><span>Taichung, Taiwan</span><a href={`mailto:${siteContent.email}`}>{siteContent.email}</a></address>
         <div className="resume-actions"><Link className="button" to="/">PORTFOLIO</Link><ContactTrigger className="button button-dark">CONTACT</ContactTrigger></div>
         <blockquote><strong>把好奇變成想法，再把想法做成作品。</strong><span>Turning curiosity into ideas, and ideas into creations.</span></blockquote>
       </div>
